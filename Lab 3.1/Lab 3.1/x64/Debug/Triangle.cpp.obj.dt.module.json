@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "Lab 3.1\\x64\\Debug\\Triangle.obj",
+            "outputs": [
+                "Lab 3.1\\x64\\Debug\\Triangle.cpp.obj.dt.module.json",
+                "Lab 3.1\\x64\\Debug\\Triangle.cpp.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}
